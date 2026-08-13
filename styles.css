@@ -350,3 +350,84 @@ button {
     display: none;
   }
 }
+
+/* Custom Extensions for Coding Challenges & Enhanced Roadmap */
+.code-editor {
+  font-family: "Space Mono", monospace, monospace;
+  background: #0b0d1b;
+  border: 1px solid #232742;
+  color: #a5f3fc;
+  border-radius: 0.85rem;
+  padding: 1rem;
+  width: 100%;
+  line-height: 1.6;
+  font-size: 0.9rem;
+  outline: none;
+  resize: vertical;
+  tab-size: 2;
+}
+
+.code-editor:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.console-box {
+  font-family: "Space Mono", monospace;
+  background: #060812;
+  border: 1px solid #1e2238;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.82rem;
+  color: #86efac;
+}
+
+.duration-pill {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.duration-pill.active,
+.duration-pill:hover {
+  background: rgba(139, 92, 246, 0.2);
+  border-color: #a78bfa;
+  color: #fff;
+}
+
+.subtask-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.65rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background 0.15s;
+}
+
+.subtask-item:hover {
+  background: rgba(139, 92, 246, 0.07);
+}
+
+.tab-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: all 0.2s;
+  background: transparent;
+  border: 1px solid transparent;
+  color: #a9a6b9;
+}
+
+.tab-btn.active {
+  background: rgba(139, 92, 246, 0.2);
+  border-color: rgba(167, 139, 250, 0.4);
+  color: #fff;
+}

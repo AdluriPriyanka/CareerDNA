@@ -187,7 +187,220 @@
    
    <section class="workspace">
     <header class="topbar">
+     <div class="search-mini flex items-<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career DNA — AI Career Intelligence</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+ </head>
+ <body class="w-full atmosphere">
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  
+  <main id="public-view">
+   <!-- LANDING PAGE -->
+   <section id="landing-page" class="landing fade">
+    <header class="flex items-center justify-between">
+     <button type="button" onclick="route('landing')" class="flex items-center gap-3">
+      <span class="grid place-items-center h-10 w-10 rounded-xl bg-violet-500 text-white"><i data-lucide="dna"></i></span>
+      <span class="canva-text text-lg font-bold tracking-tight">CAREER DNA</span>
+     </button>
+     <button class="canva-button btn btn-ghost" type="button" onclick="route('access')">Enter Workspace</button>
+    </header>
+    
+    <div class="landing-hero grid lg:grid-cols-2 gap-12">
+     <div>
+      <p class="canva-text eyebrow mb-5">AI-POWERED CAREER INTELLIGENCE</p>
+      <h1 class="canva-text font-bold tracking-tight text-5xl sm:text-6xl lg:text-7xl leading-[1.02]">Know your skills. Know your career. Build your future.</h1>
+      <p class="canva-text mt-6 max-w-xl text-lg leading-8 muted">An AI-powered career intelligence platform that connects your demonstrated skills, resume, job requirements and senior experiences.</p>
+      <div class="flex flex-wrap gap-3 mt-8">
+       <button class="canva-button btn btn-primary" type="button" onclick="route('access')">Get Started</button>
+       <button class="canva-button btn btn-ghost" type="button" onclick="document.getElementById('why').scrollIntoView({behavior:'smooth'})">Explore Career DNA</button>
+      </div>
+      <div class="flex gap-7 mt-12 text-sm">
+       <div><strong class="text-2xl text-cyan-300 metric">08</strong><br><span class="muted">skill signals</span></div>
+       <div><strong class="text-2xl text-lime-300 metric">01</strong><br><span class="muted">connected DNA</span></div>
+       <div><strong class="text-2xl text-violet-300 metric">∞</strong><br><span class="muted">senior lessons</span></div>
+      </div>
+     </div>
+     <div class="relative flex items-center justify-center">
+      <div class="absolute inset-0 rounded-[2rem] blur-3xl bg-violet-700/20"></div>
+      <div class="glass glow rounded-[2rem] p-4 relative max-w-lg w-full rotate-1">
+       <img loading="lazy" class="canva-image w-full h-72 object-cover rounded-[1.35rem] opacity-70" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+       <div class="absolute inset-x-9 bottom-9 glass rounded-2xl p-4">
+        <div class="flex justify-between items-center"><span class="text-sm font-bold">Your Career Signal</span><span class="tag text-lime-300">LIVE</span></div>
+        <div class="grid grid-cols-3 gap-3 mt-4 text-center">
+         <div><strong class="block text-xl text-violet-300">88%</strong><small class="muted">Java</small></div>
+         <div><strong class="block text-xl text-cyan-300">92%</strong><small class="muted">Fit</small></div>
+         <div><strong class="block text-xl text-lime-300">81%</strong><small class="muted">Ready</small></div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+    
+    <section id="why" class="py-16">
+     <p class="canva-text eyebrow">WHY CAREER DNA?</p>
+     <h2 class="canva-text text-3xl font-bold mt-2">Career direction, backed by evidence.</h2>
+     <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-7">
+      <article class="glass card">
+       <img loading="lazy" class="canva-image feature-photo" src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80">
+       <h3 class="canva-text font-bold mt-4">Skill DNA</h3>
+       <p class="canva-text muted text-sm mt-2">Discover your actual strengths through demonstrated skill signals.</p>
+      </article>
+      <article class="glass card">
+       <img loading="lazy" class="canva-image feature-photo" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80">
+       <h3 class="canva-text font-bold mt-4">Resume AI</h3>
+       <p class="canva-text muted text-sm mt-2">Turn resume evidence into job-readiness insights and improvements.</p>
+      </article>
+      <article class="glass card">
+       <img loading="lazy" class="canva-image feature-photo" src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80">
+       <h3 class="canva-text font-bold mt-4">Career Match</h3>
+       <p class="canva-text muted text-sm mt-2">Find opportunities that align with your strengths and your gaps.</p>
+      </article>
+      <article class="glass card">
+       <img loading="lazy" class="canva-image feature-photo" src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=80">
+       <h3 class="canva-text font-bold mt-4">Memory Capsule</h3>
+       <p class="canva-text muted text-sm mt-2">Learn from practical placement experiences before you need them.</p>
+      </article>
+     </div>
+    </section>
+   </section>
+
+   <!-- ACCESS PAGE (USER DETAILS INPUT) -->
+   <section id="access-page" class="hidden min-h-screen grid place-items-center p-5">
+    <form id="access-form" class="glass glow w-full max-w-md rounded-[1.6rem] p-7 fade">
+     <button type="button" class="text-sm muted mb-6 flex gap-2 items-center" onclick="route('landing')"><i data-lucide="arrow-left" width="16"></i> Back to Career DNA</button>
+     <p class="canva-text eyebrow">WELCOME TO CAREER DNA</p>
+     <h1 class="canva-text text-3xl font-bold mt-2">Enter your details</h1>
+     <p class="canva-text muted mt-2 text-sm">Please fill in your profile information to open your personalized workspace.</p>
+     <div class="mt-6 space-y-4">
+      <div>
+       <label class="canva-text block text-sm mb-2" for="demo-name">Full Name</label>
+       <input id="demo-name" class="field" required placeholder="Enter your full name">
+      </div>
+      <div>
+       <label class="canva-text block text-sm mb-2" for="demo-email">Email</label>
+       <input id="demo-email" type="email" class="field" required placeholder="Enter your email address">
+      </div>
+      <fieldset>
+       <legend class="canva-text text-sm mb-2">Select Your Role</legend>
+       <div class="grid grid-cols-2 gap-3">
+        <label class="glass p-3 rounded-xl cursor-pointer"><input type="radio" name="role" value="student" checked> <span class="canva-text text-sm">Student</span></label>
+        <label class="glass p-3 rounded-xl cursor-pointer"><input type="radio" name="role" value="senior"> <span class="canva-text text-sm">Senior / Alumni</span></label>
+       </div>
+      </fieldset>
+      <button class="canva-button btn btn-primary w-full" type="submit">Continue to Career DNA</button>
+     </div>
+    </form>
+   </section>
+
+   <!-- ONBOARDING PAGE -->
+   <section id="onboarding-page" class="hidden min-h-screen grid place-items-center p-5">
+    <form id="onboarding-form" class="glass w-full max-w-3xl rounded-[1.6rem] p-6 lg:p-8 fade">
+     <p class="canva-text eyebrow">PERSONALIZE YOUR DNA</p>
+     <h1 class="canva-text text-3xl font-bold mt-2">Tell us about your career direction</h1>
+     <p class="canva-text muted mt-2">These details help Career DNA personalize your assessments, matches and roadmap.</p>
+     <div class="grid md:grid-cols-2 gap-4 mt-6">
+      <div>
+       <label class="canva-text text-sm block mb-2" for="college">College / Institution</label>
+       <input id="college" class="field" placeholder="Enter your college or university">
+      </div>
+      <div>
+       <label class="canva-text text-sm block mb-2" for="branch">Branch / Specialization</label>
+       <input id="branch" class="field" placeholder="e.g. Computer Science Engineering">
+      </div>
+      <div>
+       <label class="canva-text text-sm block mb-2" for="year">Year of Study</label>
+       <select id="year" class="field"><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select>
+      </div>
+      <div>
+       <label class="canva-text text-sm block mb-2" for="semester">Semester</label>
+       <select id="semester" class="field"><option>Semester 1</option><option>Semester 2</option><option>Semester 3</option><option>Semester 4</option><option>Semester 5</option><option>Semester 6</option><option>Semester 7</option><option>Semester 8</option></select>
+      </div>
+      <div>
+       <label class="canva-text text-sm block mb-2" for="skills">Current Skills (comma-separated)</label>
+       <input id="skills" class="field" placeholder="e.g. Java, Python, SQL, Git, OOP">
+      </div>
+      <div>
+       <label class="canva-text text-sm block mb-2" for="target">Target Career Goal</label>
+       <select id="target" class="field">
+        <option>Software Development</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Data Science</option>
+        <option>AI / ML</option>
+        <option>Cybersecurity</option>
+        <option>Cloud / DevOps</option>
+        <option>UI/UX</option>
+        <option>Product Management</option>
+        <option>Testing / QA</option>
+        <option>Other</option>
+       </select>
+      </div>
+     </div>
+     <label class="flex items-center gap-2 mt-5 text-sm text-cyan-200">
+      <input id="explore" type="checkbox"> <span class="canva-text">I'm not sure yet — let Career DNA explore suitable careers for me.</span>
+     </label>
+     <button class="canva-button btn btn-primary mt-6" type="submit">Create My Career DNA Profile</button>
+    </form>
+   </section>
+  </main>
+
+  <!-- MAIN APP SHELL -->
+  <div id="app-shell" class="hidden">
+   <aside class="sidebar glass border-y-0 border-l-0">
+    <button class="flex items-center gap-3 px-2 mb-9" onclick="route('dashboard')">
+     <span class="grid place-items-center h-9 w-9 rounded-xl bg-violet-500"><i data-lucide="dna" width="19"></i></span>
+     <span class="font-bold">CAREER <span class="text-violet-300">DNA</span></span>
+    </button>
+    <nav aria-label="Primary workspace navigation" class="space-y-1">
+     <button class="nav-item" data-nav="dashboard" onclick="route('dashboard')"><i data-lucide="layout-dashboard" width="17"></i>Dashboard</button>
+     <button class="nav-item" data-nav="skill" onclick="route('skill')"><i data-lucide="dna" width="17"></i>Skill DNA</button>
+     <button class="nav-item" data-nav="resume" onclick="route('resume')"><i data-lucide="file-text" width="17"></i>Resume AI</button>
+     <button class="nav-item" data-nav="careers" onclick="route('careers')"><i data-lucide="target" width="17"></i>Career Matches</button>
+     <button class="nav-item" data-nav="job" onclick="route('job')"><i data-lucide="briefcase-business" width="17"></i>Job Match</button>
+     <button class="nav-item" data-nav="memory" onclick="route('memory')"><i data-lucide="brain-circuit" width="17"></i>Memory Capsule</button>
+     <button class="nav-item" data-nav="roadmap" onclick="route('roadmap')"><i data-lucide="map" width="17"></i>Career Roadmap</button>
+    </nav>
+    <div class="border-t border-white/10 mt-7 pt-5 space-y-1">
+     <button class="nav-item" data-nav="profile" onclick="route('profile')"><i data-lucide="user-round" width="17"></i>Profile</button>
+     <button class="nav-item" data-nav="settings" onclick="route('settings')"><i data-lucide="settings" width="17"></i>Settings</button>
+     <button class="nav-item text-red-300" onclick="logout()"><i data-lucide="log-out" width="17"></i>Logout</button>
+    </div>
+   </aside>
+   
+   <section class="workspace">
+    <header class="topbar">
      <div class="search-mini flex items-center gap-2 text-sm muted">
+      <i data-lucide="sparkles" width="17" class="text-violet-300"></i> Connected career intelligence
+     </div>
+     <div class="flex items-center gap-4">
+      <button class="btn btn-ghost !p-2" type="button" onclick="toast('Notifications are all caught up.')"><i data-lucide="bell" width="17"></i></button>
+      <button type="button" class="flex items-center gap-2" onclick="route('profile')">
+       <span id="avatar" class="grid place-items-center w-9 h-9 rounded-full bg-gradient-to-br from-violet-500 to-cyan-400 font-bold text-sm">US</span>
+       <span id="top-name" class="text-sm font-semibold hidden sm:block">User</span>
+      </button>
+     </div>
+    </header>
+    <main id="pages"></main>
+   </section>
+   
+   <nav class="mobile-nav" aria-label="Mobile workspace navigation">
+    <button onclick="route('dashboard')"><i data-lucide="home" width="18"></i>Home</button>
+    <button onclick="route('skill')"><i data-lucide="dna" width="18"></i>Skills</button>
+    <button onclick="route('resume')"><i data-lucide="file-text" width="18"></i>Resume</button>
+    <button onclick="route('roadmap')"><i data-lucide="map" width="18"></i>Roadmap</button>
+   </nav>
+  </div>
+
+  <script src="script.js"></script>
+ </body>
+</html>center gap-2 text-sm muted">
       <i data-lucide="sparkles" width="17" class="text-violet-300"></i> Connected career intelligence
      </div>
      <div class="flex items-center gap-4">
